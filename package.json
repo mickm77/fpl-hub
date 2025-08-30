@@ -1,0 +1,58 @@
+{
+    "name": "fpl-optimizer-web",
+    "version": "2.0.0",
+    "description": "Fantasy Premier League team optimization web application",
+    "private": true,
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint",
+        "cli": "node cli/index.js",
+        "analyze": "node cli/analyzer.js",
+        "optimize": "node cli/optimizer.js",
+        "setup": "node cli/setup.js",
+        "test": "node test-installation.js"
+    },
+    "dependencies": {
+        "@headlessui/react": "^1.7.17",
+        "@heroicons/react": "^2.0.18",
+        "@tailwindcss/forms": "^0.5.6",
+        "@tailwindcss/typography": "^0.5.10",
+        "axios": "^1.6.0",
+        "dotenv": "^16.3.1",
+        "framer-motion": "^10.16.0",
+        "lodash": "^4.17.21",
+        "moment": "^2.30.1",
+        "next": "^14.0.0",
+        "react": "^18.0.0",
+        "react-dom": "^18.0.0",
+        "react-hot-toast": "^2.4.1",
+        "recharts": "^2.8.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "@types/react": "^18.0.0",
+        "@types/react-dom": "^18.0.0",
+        "autoprefixer": "^10.4.16",
+        "chalk": "^4.1.2",
+        "cli-table3": "^0.6.3",
+        "eslint": "^8.0.0",
+        "eslint-config-next": "^14.0.0",
+        "inquirer": "^8.2.6",
+        "postcss": "^8.4.31",
+        "tailwindcss": "^3.3.5",
+        "typescript": "^5.0.0"
+    },
+    "keywords": [
+        "fantasy",
+        "premier-league",
+        "fpl",
+        "optimization",
+        "football",
+        "nextjs",
+        "react"
+    ],
+    "author": "FPL Optimizer",
+    "license": "MIT"
+}
